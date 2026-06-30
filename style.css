@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Saira", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(
+    to top right,
+    rgb(244, 115, 93),
+    rgb(244, 209, 98) 65%
+  );
+  height: 100vh;
+}
+
+.suspense {
+}
+.suspense:hover .suspense-fallback {
+  display: none;
+}
+
+.suspense-fallback {
+  display: block;
+  color: gray;
+}
+
+.suspense-text {
+  display: none;
+  font: bold;
+}
+.suspense:hover .suspense-text {
+  display: block;
+}
+
+.wrapper {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: larger;
+}
